@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DANLU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@400;600;700&family=Archivo+Black&family=Bebas+Neue&family=Bodoni+Moda:opsz,wght@6..96,500..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===================== VISTA 1 · SELECTOR ===================== -->
+  <section class="view view--entry" id="view-entry" data-view="entry">
+    <div class="entry-glow" aria-hidden="true"></div>
+    <h1 class="entry-brand" data-c="brand"></h1>
+
+    <div class="selector" role="group">
+      <button class="pick" data-go="daniel" type="button">
+        <span class="pick-frame">
+          <img src="assets/dan-logo.jpeg" data-fallback="assets/dan-logo.jpg|assets/dan-logo.png|assets/dan-logo.webp|assets/dan-forbes.jpeg" alt="" class="pick-img pick-img--dan">
+        </span>
+        <span class="pick-emoji" data-c="entry.daniel.emoji"></span>
+        <span class="pick-name" data-c="entry.daniel.label"></span>
+      </button>
+
+      <div class="heart" data-go="pareja" role="button" tabindex="0" aria-label="Ver la portada de los dos">
+        <svg aria-hidden="true" viewBox="0 0 32 29"><path d="M16 28.6 13.7 26.5C5.6 19.2.3 14.4.3 8.5.3 3.7 4 0 8.8 0c2.7 0 5.3 1.3 7.2 3.3C17.9 1.3 20.5 0 23.2 0 28 0 31.7 3.7 31.7 8.5c0 5.9-5.3 10.7-13.4 18L16 28.6Z"/></svg>
+      </div>
+
+      <button class="pick" data-go="lucero" type="button">
+        <span class="pick-frame">
+          <img src="assets/lu-logo.jpeg" data-fallback="assets/lu-logo.jpg|assets/lu-logo.png|assets/lu-logo.webp|assets/lu-forbes.jpeg" alt="" class="pick-img pick-img--lu">
+        </span>
+        <span class="pick-emoji" data-c="entry.lucero.emoji"></span>
+        <span class="pick-name" data-c="entry.lucero.label"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA 2 · PORTADA LUCERO ===================== -->
+  <section class="view view--cover view--lu" id="view-lucero" data-view="lucero">
+    <div class="cover-backdrop" style="background-image:url('assets/lu-forbes.jpeg')" aria-hidden="true"></div>
+    <nav class="cover-nav">
+      <button class="nav-btn" data-go="entry" type="button" aria-label="Volver al inicio">
+        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+    </nav>
+
+    <div class="cover-stage">
+      <article class="cover cover--lu" data-w="488" data-h="629">
+        <img class="cover-photo lu-photo" src="assets/lu-forbes.jpeg" alt="">
+        <div class="cover-shade lu-shade"></div>
+
+        <div class="el rule" style="left:30px;top:21px;width:176px"></div>
+        <div class="el rule" style="left:278px;top:21px;width:180px"></div>
+        <div class="el lu-tag" style="left:207px;top:0;width:71px;height:39px" data-c="lucero.tag"></div>
+
+        <div class="el logo-row" style="left:0;top:39px;width:488px">
+          <span class="logo lu-logo">
+            <span data-c="brand"></span>
+            <span class="logo-country lu-country" data-c="lucero.country"></span>
+          </span>
+        </div>
+
+        <div class="el lu-name" style="left:28px;top:198px;width:160px" data-c="lucero.name"></div>
+        <div class="el lu-role" style="left:28px;top:256px;width:150px" data-c="lucero.role"></div>
+
+        <div class="el lu-side lu-side--left" style="left:28px;top:298px;width:120px">
+          <span class="lu-side-title" data-c="lucero.bookTitle"></span>
+          <span class="lu-side-text" data-c="lucero.bookText"></span>
+        </div>
+        <div class="el lu-side" style="left:352px;top:236px;width:120px">
+          <span class="lu-side-title" data-c="lucero.sideTitle"></span>
+          <span class="lu-side-text" data-c="lucero.sideText"></span>
+        </div>
+
+        <div class="el lu-headline" style="left:14px;top:500px;width:460px" data-c="lucero.headline"></div>
+        <div class="el lu-desc" style="left:34px;top:568px;width:420px" data-c="lucero.description"></div>
+
+        <div class="cover-gloss"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA 3 · PORTADA DANIEL ===================== -->
+  <section class="view view--cover view--dan" id="view-daniel" data-view="daniel">
+    <div class="cover-backdrop" style="background-image:url('assets/dan-forbes.jpeg')" aria-hidden="true"></div>
+    <nav class="cover-nav">
+      <button class="nav-btn" data-go="entry" type="button" aria-label="Volver al inicio">
+        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+    </nav>
+
+    <div class="cover-stage">
+      <article class="cover cover--dan" data-w="478" data-h="642">
+        <img class="cover-photo dan-photo" src="assets/dan-forbes.jpeg" alt="">
+        <div class="cover-shade dan-shade"></div>
+
+        <!-- franja superior -->
+        <div class="el dan-top">
+          <span class="dan-kicker" data-c="daniel.kicker"></span>
+          <span class="dan-kicker-text" data-c="daniel.kickerText"></span>
+        </div>
+
+        <!-- logo -->
+        <div class="el logo-row" style="left:0;top:34px;width:478px">
+          <span class="logo dan-logo">
+            <span data-c="brand"></span>
+            <span class="logo-country dan-country" data-c="daniel.country"></span>
+          </span>
+        </div>
+        <div class="el dan-edition" style="left:0;top:127px;width:478px" data-c="daniel.edition"></div>
+
+        <!-- columna derecha -->
+        <div class="el dan-plus" style="left:449px;top:34px;width:20px">+</div>
+        <div class="el dan-excl-label" style="left:416px;top:58px;width:56px" data-c="daniel.exclusiveLabel"></div>
+        <div class="el dan-excl-text" style="left:396px;top:80px;width:76px" data-c="daniel.exclusiveText"></div>
+        <div class="el dan-side-title" style="left:400px;top:172px;width:72px" data-c="daniel.sideTitle"></div>
+        <div class="el dan-side-text" style="left:400px;top:188px;width:72px" data-c="daniel.sideText"></div>
+
+        <!-- columna izquierda -->
+        <div class="el dan-special" style="left:14px;top:130px;width:90px" data-c="daniel.specialTitle"></div>
+        <div class="el dan-special-sub" style="left:14px;top:150px;width:90px" data-c="daniel.specialSubtitle"></div>
+        <ul class="el dan-editorials" style="left:14px;top:172px;width:92px" data-list="daniel.editorials"></ul>
+
+        <!-- persona -->
+        <svg class="el dan-arrow" style="left:66px;top:330px;width:46px;height:44px" viewBox="0 0 46 44" aria-hidden="true">
+          <path d="M6 40 C 8 22, 20 10, 40 6" />
+          <path d="M31 2 L 41 6 L 34 14" />
+        </svg>
+        <div class="el dan-name" style="left:28px;top:378px;width:100px" data-c="daniel.name"></div>
+        <div class="el dan-nick" style="left:28px;top:394px;width:100px" data-c="daniel.nickname"></div>
+
+        <!-- bloque titular -->
+        <div class="el dan-number" style="right:304px;top:452px;text-align:right" data-c="daniel.number"></div>
+        <div class="el dan-cross-h" style="left:178px;top:484px;width:52px;height:5px"></div>
+        <div class="el dan-cross-v" style="left:201px;top:452px;width:5px;height:72px"></div>
+        <div class="el dan-title" style="left:232px;top:448px;width:236px" data-c="daniel.title"></div>
+        <div class="el dan-title-box" style="left:232px;top:530px;width:232px;height:35px" data-c="daniel.titleBox"></div>
+        <div class="el dan-desc" style="left:250px;top:572px;width:216px" data-c="daniel.description"></div>
+
+        <div class="cover-gloss"></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== VISTA 4 · PORTADA DE LOS DOS (corazón) ===================== -->
+  <section class="view view--cover view--gt" id="view-pareja" data-view="pareja">
+    <div class="cover-backdrop" style="background-image:url('assets/danlu-newspaper.jpeg')" aria-hidden="true"></div>
+    <nav class="cover-nav">
+      <button class="nav-btn" data-go="entry" type="button" aria-label="Volver al inicio">
+        <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+    </nav>
+
+    <div class="cover-stage">
+      <article class="cover cover--gt" data-w="1280" data-h="1600">
+        <!-- capas: fondo → panel rojo → logo → cabeza recortada (queda delante del logo) -->
+        <img class="cover-photo gt-photo" src="assets/danlu-newspaper.jpeg" alt="">
+        <div class="el gt-panel" style="left:0;top:0;width:800px;height:330px"></div>
+        <div class="el gt-mast" style="left:0;top:40px;width:800px" data-c="brand"></div>
+        <div class="el gt-mast-sub" style="left:44px;top:280px;width:380px;text-align:left" data-c="pareja.subtitle"></div>
+        <img class="el gt-head" src="assets/danlu-newspaper-head.png" alt="">
+        <div class="cover-shade gt-shade"></div>
+
+        <div class="el gt-authors" style="left:30px;top:338px;width:760px" data-c="pareja.authors"></div>
+        <div class="el gt-teaser" style="left:30px;top:384px;width:400px" data-c="pareja.teaser"></div>
+        <div class="el gt-hl" style="left:29px;top:765px;width:520px" data-c="pareja.headlineLeft"></div>
+        <div class="el gt-hl gt-hl--r" style="left:930px;top:770px;width:325px" data-c="pareja.headlineRight"></div>
+
+        <div class="el gt-name" style="left:60px;top:1150px;width:760px" data-c="pareja.name"></div>
+        <div class="el gt-quote" style="left:64px;top:1290px;width:620px" data-c="pareja.quote"></div>
+
+        <div class="el gt-bc" style="left:1122px;top:1306px;width:110px;height:239px">
+          <span class="gt-bc-bars"></span>
+          <span class="gt-bc-num" data-c="pareja.barcode"></span>
+        </div>
+        <div class="el gt-web" style="left:1236px;top:1306px;width:34px;height:239px" data-c="pareja.side"></div>
+
+        <div class="cover-gloss"></div>
+      </article>
+    </div>
+  </section>
+
+  <script src="js/content.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/fx.js"></script>
+</body>
+</html>
